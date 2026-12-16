@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kota Tsuruhara | Robotics</title>
+<meta name="description" content="Kota Tsuruhara — Robot locomotion, reinforcement learning and sim-to-real adaptation. ロボットの移動制御と強化学習の研究。">
+<script>
+function language(){
+ document.documentElement.lang = location.search==='?en'?'en':location.search==='?ja' || navigator.language.startsWith('ja')?'ja':'en'
+}
+language()
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="#top"><svg width="38" height="32" viewBox="0 0 38 32" fill="none" stroke="currentColor" stroke-width="4"><path d="M2 25L12 7L22 25L34 5M9 16H30"/></svg>trhrobo</a>
+<nav>
+<a href="#papers"><span lang="ja">論文</span><span lang="en">Publications</span></a>
+<a href="#videos"><span lang="ja">研究動画</span><span lang="en">Videos</span></a>
+<div class="switch"><a href="?ja" hreflang="ja" aria-label="日本語">JA</a> / <a href="?en" hreflang="en" aria-label="English">EN</a></div>
+</nav>
+</header>
+<main id="top">
+<section class="hero">
+<div>
+<small>ROBOT LOCOMOTION</small>
+<h1>Kota<br>Tsuruhara</h1>
+<p lang="ja">東京農工大学の修士課程で、四脚ロボットの移動制御を研究しています。特に、シミュレーションで学んだ歩き方を、足先の形状が変わった実機にどう適応させるかに取り組んでいます。</p>
+<p lang="en">I’m a master’s student at Tokyo University of Agriculture and Technology. I study how quadruped robots can adapt walking skills learned in simulation when the shape of their feet changes in the real world.</p>
+<a class="external" href="https://github.com/trhrobo">GitHub ↗</a>
+</div>
+<figure>
+<img src="assets/teaser.webp" width="1600" height="1123" alt="Unitree Go2 wearing blue and yellow shoes">
+<figcaption>SHOES &nbsp; / &nbsp; Unitree Go2</figcaption>
+</figure>
+</section>
+<section id="papers">
+<h2><span lang="ja">論文</span><span lang="en">Publications</span></h2>
+<article>
+<small>CoRL 2026</small>
+<div>
+<h3><a href="https://trhrobo.github.io/SHOES/">SHOES: Sim-to-real Hardware-adaptation via On-policy Expansion of Skills for Legged Robots</a></h3>
+<p><strong>Kota Tsuruhara</strong>, Tsung-Yuan Chen, Kento Kawaharazuka</p>
+<div class="links">
+<a href="https://trhrobo.github.io/SHOES/"><span lang="ja">研究ページ</span><span lang="en">Project</span> ↗</a>
+<a href="https://arxiv.org/abs/2610.16457">arXiv ↗</a>
+<a href="https://trhrobo.github.io/SHOES/assets/shoes-paper.pdf">PDF ↗</a>
+<a href="https://youtu.be/OTEKMQmsNl4">YouTube ↗</a>
+</div>
+</div>
+</article>
+</section>
+<section id="videos">
+<h2><span lang="ja">研究動画</span><span lang="en">Research videos</span></h2>
+<div class="grid">
+<figure>
+<video controls playsinline preload="none" poster="assets/real-training-poster.webp" src="https://trhrobo.github.io/SHOES/assets/SHOES_real_5x.mp4" aria-labelledby="real"></video>
+<figcaption id="real"><span lang="ja">靴を履いた四脚ロボットの歩行学習（実機・5倍速）</span><span lang="en">Learning to walk with shoes on hardware (5× speed)</span></figcaption>
+</figure>
+<figure>
+<video controls playsinline preload="none" poster="assets/safebox-poster-1080p.webp" src="https://trhrobo.github.io/SHOES/assets/safebox-training-1080p.mp4" aria-labelledby="sim"></video>
+<figcaption id="sim"><span lang="ja">限られた空間での歩行学習（シミュレーション）</span><span lang="en">Training in a confined workspace in simulation</span></figcaption>
+</figure>
+</div>
+</section>
+</main>
+<footer>© Kota Tsuruhara <a href="#top">↑ Top</a></footer>
+</body>
+</html>
